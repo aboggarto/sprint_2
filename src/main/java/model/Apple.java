@@ -14,9 +14,6 @@ public class Apple extends Food {
         if (Colour.RED_APPLE.equalsIgnoreCase(colour)) {
             return Discount.RED_APPLE_DISCOUNT;
         }
-        if (Colour.GREEN_APPLE.equalsIgnoreCase(colour)) {
-            return Discount.GREEN_APPLE_DISCOUNT; //добавила использование GREEN_APPLE_DISCOUNT
-        }
         return 0.0;
     }
 

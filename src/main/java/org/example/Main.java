@@ -13,13 +13,10 @@ public class Main {
         Apple greenApple = new Apple(8, 60.0, Colour.GREEN_APPLE);
 
         Food[] products = new Food[]{meat, redApple, greenApple};
-
         ShoppingCart cart = new ShoppingCart(products);
 
         System.out.println("Сумма без скидки: " + cart.getTotalPriceWithoutDiscount());
         System.out.println("Сумма со скидкой: " + cart.getTotalPriceWithDiscount());
         System.out.println("Сумма вегетарианских продуктов без скидки: " + cart.getVegetarianTotalPrice());
-
-
     }
 }
